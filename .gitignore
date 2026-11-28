@@ -1,0 +1,10 @@
+# Local secrets & credentials (NEVER commit)
+secrets/
+credentials/
+*.secret
+*.key
+*.pem
+*credentials*.md
+*passwords*.md
+.env
+.env.*
