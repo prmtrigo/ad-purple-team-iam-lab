@@ -1,9 +1,4 @@
 # Phase 1: Isolated Active Directory & SIEM Lab Infrastructure
-
-**Repository:** [prmtrigo/ad-purple-team-iam-lab](https://github.com/prmtrigo/ad-purple-team-iam-lab)  
-**Environment:** Oracle VirtualBox (Isolated Internal Network: `lab_ad_sec`)  
-**Status:** Completed
-
 ---
 
 ## 1. Objective
@@ -33,8 +28,6 @@ All virtual machines communicate over an isolated VirtualBox Internal Network na
 * Configured persistent hostname on the SIEM node:
   ```bash
   sudo hostnamectl set-hostname SIEM01
-
-```
 
 ### 3.2 Static Network Configuration (`SIEM01`)
 
