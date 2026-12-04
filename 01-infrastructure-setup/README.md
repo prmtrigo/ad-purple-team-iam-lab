@@ -1,4 +1,3 @@
-```markdown
 # Phase 1: Isolated Active Directory & SIEM Lab Infrastructure
 
 **Repository:** [prmtrigo/ad-purple-team-iam-lab](https://github.com/prmtrigo/ad-purple-team-iam-lab)  
